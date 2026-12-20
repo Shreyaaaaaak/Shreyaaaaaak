@@ -7,6 +7,7 @@ Building at the intersection of software engineering and design.
 - Full-stack web apps (Python · FastAPI · React · JavaScript)
 - ML & computer vision (TensorFlow · MediaPipe · OpenCV)
 - UI/UX design with a focus on clean, functional interfaces
+- Digital Design & Verilog
 
 ## Some of my Projects
 -  **GitHub Profile Analyzer** — FastAPI + Chart.js dev insights tool
